@@ -1,0 +1,42 @@
+@font-face {
+    font-family: 'Yatra One';
+    src: url('https://fonts.googleapis.com/css2?family=Yatra+One&display=swap');
+}
+@font-face {
+    font-family: 'Eagle Lake';
+    src: url('https://fonts.googleapis.com/css2?family=Eagle+Lake&display=swap');
+}
+body {
+    background-color: black;
+    color: white;
+    font-family: 'Yatra One';
+    font-size: 15px;
+}
+h1, h2, h3, h4, h5, h6, p {
+    color: white;
+    font-family: 'Eagle Lake';
+}
+p {
+    color: white;
+}
+a:link {
+    color: grey;
+    text-decoration: none;
+  }
+  a:visited {
+    color: grey;
+    text-decoration: none;
+  }
+  a:hover {
+    color: lightgrey;
+    text-decoration: none;
+    font-style: italic;
+  }
+  a:active {
+    color: grey;
+    text-decoration: none;
+    font-style: italic;
+  }
+details {
+    
+}
